@@ -1,0 +1,16 @@
+{
+  "schema_version": "1.0",
+  "target_info": {
+    "ip": "192.168.100.10",
+    "os": "Ubuntu 22.04 LTS"
+  },
+  "port_findings": [
+    {"port": 80,   "service": "http"},
+    {"port": 22,   "service": "ssh"},
+    {"port": 3306, "service": "mysql"}
+  ],
+  "vuln_findings": [
+    {"attck_id": "T1190", "title": "Exploit Public-Facing Application", "cvss": 9.8},
+    {"attck_id": "T1059", "title": "Command and Scripting Interpreter",  "cvss": 7.2}
+  ]
+}

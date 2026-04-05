@@ -1,0 +1,52 @@
+{
+  "sequence_id": "00000000-0000-0000-0000-000000000001",
+  "session_id":  "00000000-0000-0000-0000-000000000000",
+  "target_ip":   "192.168.100.10",
+  "target_os":   "Ubuntu 22.04 LTS",
+  "generated_at": "2026-04-05T00:00:00+00:00",
+  "llm_model":   "fixture",
+  "is_unique":   true,
+  "sequence_hash": "",
+  "events": [
+    {
+      "event_id":     "aaaaaaaa-0000-0000-0000-000000000001",
+      "event_type":   "process",
+      "timestamp_ns": 500000000,
+      "description":  "Spawned recon helper process with randomized binary name",
+      "technique_id": "T1059",
+      "tactic":       "execution",
+      "destructive":  false,
+      "raw_hash":     ""
+    },
+    {
+      "event_id":     "aaaaaaaa-0000-0000-0000-000000000002",
+      "event_type":   "network",
+      "timestamp_ns": 1200000000,
+      "description":  "Issued DNS query for internal hostname enumeration",
+      "technique_id": "T1016",
+      "tactic":       "discovery",
+      "destructive":  false,
+      "raw_hash":     ""
+    },
+    {
+      "event_id":     "aaaaaaaa-0000-0000-0000-000000000003",
+      "event_type":   "filesystem",
+      "timestamp_ns": 2000000000,
+      "description":  "Read /etc/passwd for local user enumeration",
+      "technique_id": "T1087",
+      "tactic":       "discovery",
+      "destructive":  false,
+      "raw_hash":     ""
+    },
+    {
+      "event_id":     "aaaaaaaa-0000-0000-0000-000000000004",
+      "event_type":   "registry",
+      "timestamp_ns": 3100000000,
+      "description":  "Read HKLM\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion for OS fingerprint",
+      "technique_id": "T1082",
+      "tactic":       "discovery",
+      "destructive":  false,
+      "raw_hash":     ""
+    }
+  ]
+}
